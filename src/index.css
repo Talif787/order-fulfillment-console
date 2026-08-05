@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 247 248 250;
+  --surface: 255 255 255;
+  --line: 228 231 237;
+  --ink: 21 24 31;
+  --muted: 108 116 130;
+  --primary: 67 56 202;
+  --primary-fg: 255 255 255;
+}
+
+.dark {
+  --bg: 13 15 20;
+  --surface: 21 25 33;
+  --line: 38 43 54;
+  --ink: 227 231 238;
+  --muted: 147 156 170;
+  --primary: 129 140 248;
+  --primary-fg: 15 17 22;
+}
+
+html {
+  color-scheme: light dark;
+}
+
+body {
+  @apply bg-bg text-ink font-sans antialiased;
+}
+
+/* Numeric and identifier text lines up better with tabular figures. */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
