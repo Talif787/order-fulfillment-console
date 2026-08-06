@@ -12,3 +12,20 @@ export async function getShipment(orderId: string): Promise<Shipment | null> {
     throw err;
   }
 }
+
+export async function dispatchShipment(
+  orderId: string,
+  carrier: string,
+  trackingCode: string
+): Promise<Shipment> {
+  return apiFetch<Shipment>(`${API.fulfillment}/v1/shipments/${orderId}/dispatch`, {
+    method: "POST",
+    body: { carrier, trackingCode },
+  });
+}
+
+export async function deliverShipment(orderId: string): Promise<Shipment> {
+  return apiFetch<Shipment>(`${API.fulfillment}/v1/shipments/${orderId}/deliver`, {
+    method: "POST",
+  });
+}
