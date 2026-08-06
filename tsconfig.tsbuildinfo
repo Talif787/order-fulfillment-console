@@ -1,1 +1,0 @@
-{"root":["./src/App.tsx","./src/main.tsx","./src/app/Layout.tsx","./src/app/theme.tsx","./src/components/ui/Badge.tsx","./src/components/ui/Button.tsx","./src/components/ui/Card.tsx","./src/lib/config.ts","./src/pages/NewOrderPage.tsx","./src/pages/NotFoundPage.tsx","./src/pages/OrderPage.tsx","./src/pages/ShipmentsPage.tsx","./src/pages/StockPage.tsx"],"version":"5.9.3"}

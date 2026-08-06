@@ -1,4 +1,5 @@
 import { Card, CardHeader } from "../components/ui/Card";
+import { PlaceOrderForm } from "../features/orders/PlaceOrderForm";
 
 export function NewOrderPage() {
   return (
@@ -10,8 +11,10 @@ export function NewOrderPage() {
         </p>
       </div>
       <Card>
-        <CardHeader title="Order details" subtitle="The place-order form lands in the next slice." />
-        <div className="text-muted px-5 py-10 text-center text-sm">Coming next.</div>
+        <CardHeader title="Order details" subtitle="Submit to place the order and open its lifecycle." />
+        <div className="p-5">
+          <PlaceOrderForm />
+        </div>
       </Card>
     </div>
   );
