@@ -1,5 +1,7 @@
 # Order Fulfillment Console
 
+![Order lifecycle timeline](docs/timeline.png)
+
 A web console for placing orders and watching them move, in real time, through an
 event-driven, saga-based backend: reservation, payment, confirmation, shipment.
 
